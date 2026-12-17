@@ -11,26 +11,9 @@ import { ValuePropSection } from "@/components/sections/ValuePropSection";
 import { WhatsAppCtaSection } from "@/components/sections/WhatsAppCtaSection";
 import { WhatsAppFab } from "@/components/ui/WhatsAppFab";
 import { faqItems } from "@/content/faq";
+import { JsonLd } from "@/components/ui/JsonLd";
 
 export default function Home() {
-  const localBusinessSchema = {
-    "@context": "https://schema.org",
-    "@type": "TouristInformationCenter",
-    name: "Cari Turismo",
-    url: "https://cariturismo.com",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Villa Carlos Paz",
-      addressRegion: "Cordoba",
-      addressCountry: "AR",
-    },
-    contactPoint: {
-      "@type": "ContactPoint",
-      contactType: "customer support",
-      availableLanguage: "Spanish",
-    },
-  };
-
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -46,14 +29,7 @@ export default function Home() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      <JsonLd data={faqSchema} />
       <Navbar />
       <main id="landing-root">
         <HeroSection />

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const SITE_URL = "https://cariturismo.com";
+const SITE_URL = "https://www.cariturismo.com.ar";
 const DEFAULT_IMAGE = "/logo.png";
 
 type BuildMetadataOptions = {

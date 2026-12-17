@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import Script from "next/script";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { socialLinks } from "@/content/social";
 import { requestLandingMotionRefresh } from "@/lib/landing-motion";
 
@@ -32,12 +32,35 @@ const InstagramIcon = ({ className }: { className?: string }) => (
 
 export function InstagramSection() {
   const sectionRef = useRef<HTMLElement | null>(null);
+  const [embedsEnabled, setEmbedsEnabled] = useState(false);
 
   useEffect(() => {
-    window.instgrm?.Embeds?.process();
+    const section = sectionRef.current;
+    if (!section || typeof IntersectionObserver === "undefined") return;
 
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        setEmbedsEnabled(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: "400px" });
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
     let frame = 0;
     let resizeObserver: ResizeObserver | undefined;
+    const labelFrames = () => {
+      sectionRef.current?.querySelectorAll("iframe").forEach((iframe, index) => {
+        if (!iframe.title) iframe.title = `Publicación ${index + 1} de Cari Turismo en Instagram`;
+      });
+    };
+    const mutationObserver = new MutationObserver(labelFrames);
+    if (sectionRef.current) {
+      mutationObserver.observe(sectionRef.current, { childList: true, subtree: true });
+    }
+    labelFrames();
 
     const queueRefresh = (reason: string) => {
       if (frame) {
@@ -68,6 +91,7 @@ export function InstagramSection() {
       }
 
       resizeObserver?.disconnect();
+      mutationObserver.disconnect();
     };
   }, []);
 
@@ -157,15 +181,24 @@ export function InstagramSection() {
           </Link>
         </div>
 
-        <Script
+        {!embedsEnabled ? (
+          <button
+            type="button"
+            onClick={() => setEmbedsEnabled(true)}
+            className="mt-5 min-h-11 border border-[var(--border-default)] px-5 py-3 text-sm text-[var(--text-secondary)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--brand-primary)]"
+          >
+            Cargar publicaciones de Instagram
+          </button>
+        ) : null}
+        {embedsEnabled ? <Script
           id="instagram-embed-script"
           src="https://www.instagram.com/embed.js"
-          strategy="lazyOnload"
-          onLoad={() => {
+          strategy="afterInteractive"
+          onReady={() => {
             window.instgrm?.Embeds?.process();
             requestLandingMotionRefresh("instagram:script-load");
           }}
-        />
+        /> : null}
       </div>
     </section>
   );

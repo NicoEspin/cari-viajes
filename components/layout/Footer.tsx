@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { footerLinks } from "@/content/navigation";
 import { socialLinks } from "@/content/social";
-import { generateWhatsAppLink, whatsappMessages } from "@/lib/whatsapp";
+import { generateWhatsAppLink, whatsappMessages, whatsappNumber } from "@/lib/whatsapp";
+import { googleMapsUrl } from "@/lib/structured-data";
 
 export function Footer() {
   return (
@@ -48,7 +49,10 @@ export function Footer() {
               rel="noopener noreferrer"
               className="block hover:text-[var(--brand-accent-1)]"
             >
-              WhatsApp
+              WhatsApp: +{whatsappNumber}
+            </a>
+            <a href={googleMapsUrl} target="_blank" rel="noopener noreferrer" className="block hover:text-[var(--brand-accent-1)]">
+              Cari Turismo en Google Maps
             </a>
             <Link
               href={socialLinks.instagram.url}

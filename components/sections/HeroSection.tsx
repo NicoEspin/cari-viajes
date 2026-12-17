@@ -205,11 +205,14 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      aria-label="Inicio"
+      aria-labelledby="home-heading"
       className="hero-section relative isolate overflow-hidden scroll-mt-24
         flex min-h-[100svh] flex-col
         md:flex-row md:min-h-screen md:h-auto md:items-end md:px-10 md:pb-20 md:pt-28 md:scroll-mt-28"
     >
+      <h1 id="home-heading" className="sr-only">
+        Carlos Paz se vive mejor cuando te guían bien.
+      </h1>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 border border-[rgba(13,13,11,0.08)] [mask-image:linear-gradient(180deg,rgba(0,0,0,0.7),transparent_78%)]"
@@ -289,7 +292,7 @@ export function HeroSection() {
               alt="Viajera sonriendo sentada sobre una valija lista para salir de excursion"
               priority
               placeholder="blur"
-              quality={96}
+              quality={75}
               fill
               sizes="90vw"
               className="object-contain object-bottom"
@@ -323,17 +326,17 @@ export function HeroSection() {
           </div>
 
           <div className="flex-1">
-            <h1 className="hero-heading font-display text-[clamp(1.9rem,8.5vw,2.6rem)] font-normal leading-[0.97] tracking-[-0.03em] text-[var(--ink)]">
+            <p aria-hidden="true" className="hero-heading font-display text-[clamp(1.9rem,8.5vw,2.6rem)] font-normal leading-[0.97] tracking-[-0.03em] text-[var(--ink)]">
               Carlos Paz se vive mejor
               <span className="block text-[var(--brand-primary)]">
                 cuando te guían bien.
               </span>
-            </h1>
+            </p>
 
             <RouteIndicator />
 
             <p className="hero-support-copy text-[0.84rem] leading-[1.65] text-[var(--text-secondary)]">
-              Excursiones, city tours y traslados con guía clara desde el primer
+              Excursiones en Carlos Paz, city tours y traslados con guía clara desde el primer
               mensaje. Menos vueltas, mejor plan y salida rápida por WhatsApp.
             </p>
           </div>
@@ -367,13 +370,13 @@ export function HeroSection() {
                 Villa Carlos Paz · Córdoba
               </span>
             </div>
-            <h1 className="hero-heading max-w-[12ch] font-display text-[clamp(2.7rem,8vw,5.4rem)] font-normal leading-[0.97] tracking-[-0.03em] text-[var(--ink)]">
+            <p aria-hidden="true" className="hero-heading max-w-[12ch] font-display text-[clamp(2.7rem,8vw,5.4rem)] font-normal leading-[0.97] tracking-[-0.03em] text-[var(--ink)]">
               Carlos Paz se vive mejor
               <span className="block text-[var(--brand-primary)]">
                 {" "}
                 cuando te guían bien.
               </span>
-            </h1>
+            </p>
             <RouteIndicator />
             <p className="hero-support-copy mt-2 max-w-[52ch] text-[0.98rem] leading-7 text-[var(--text-secondary)] md:text-[1.03rem] md:leading-8">
               Excursiones en Carlos Paz, city tours y traslados especiales con
@@ -404,7 +407,7 @@ export function HeroSection() {
               alt="Viajera sonriendo sentada sobre una valija lista para salir de excursion"
               priority
               placeholder="blur"
-              quality={96}
+              quality={75}
               sizes="(min-width: 1280px) 600px, (min-width: 1024px) 48vw, (min-width: 768px) 72vw, 94vw"
               className="absolute bottom-0 left-1/2 z-[3] w-full max-w-[720px] -translate-x-1/2 object-contain drop-shadow-[0_28px_64px_rgba(0,0,0,0.32)] lg:left-auto lg:right-[-4%] lg:translate-x-0"
             />

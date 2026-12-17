@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Montserrat, Playfair_Display } from "next/font/google";
 import "./globals.css";
+import { siteUrl } from "@/lib/metadata";
+import { JsonLd } from "@/components/ui/JsonLd";
+import { siteSchema } from "@/lib/structured-data";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -17,7 +20,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://cariturismo.com"),
+  metadataBase: new URL(siteUrl),
   title: "Excursiones en Carlos Paz | Cari Turismo · Guia Local",
   description:
     "Excursiones, city tours y traslados en Villa Carlos Paz con atencion personalizada y beneficios exclusivos. Escribinos por WhatsApp.",
@@ -33,7 +36,7 @@ export const metadata: Metadata = {
     title: "Excursiones en Carlos Paz | Cari Turismo",
     description:
       "Tu guia local para excursiones, atractivos y traslados en Villa Carlos Paz.",
-    url: "https://cariturismo.com",
+    url: siteUrl,
     siteName: "Cari Turismo",
     locale: "es_AR",
     type: "website",
@@ -65,7 +68,10 @@ export default function RootLayout({
       lang="es-AR"
       className={`${montserrat.variable} ${playfair.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <JsonLd data={siteSchema} />
+        {children}
+      </body>
     </html>
   );
 }

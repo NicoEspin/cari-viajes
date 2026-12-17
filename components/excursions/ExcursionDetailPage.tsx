@@ -15,6 +15,7 @@ import {
 import { SectionEyebrow } from "@/components/ui/SectionEyebrow";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { getExcursionMediaBySlug } from "@/lib/excursion-media";
+import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 
 function InfoColumn({ title, items }: { title: string; items: string[] }) {
   if (!items.length) {
@@ -74,17 +75,11 @@ export function ExcursionDetailPage({ excursion }: { excursion: Excursion }) {
           }}
         />
         <div className="relative mx-auto w-full max-w-[1200px]">
-          <div className="flex flex-wrap items-center gap-3 text-[0.66rem] tracking-[0.2em] uppercase text-white/55">
-            <Link href="/" className="transition-colors hover:text-[var(--gold)]">
-              Inicio
-            </Link>
-            <span>/</span>
-            <Link href="/excursiones" className="transition-colors hover:text-[var(--gold)]">
-              Excursiones
-            </Link>
-            <span>/</span>
-            <span className="text-white/82">{excursion.shortTitle}</span>
-          </div>
+          <Breadcrumbs items={[
+            { name: "Inicio", path: "/" },
+            { name: "Excursiones", path: "/excursiones" },
+            { name: excursion.shortTitle, path: `/excursiones/${excursion.slug}` },
+          ]} />
 
           <div className="mt-8 max-w-[720px] rounded-[28px] border border-white/12 bg-[rgba(5,8,7,0.3)] p-6 backdrop-blur-[6px] md:p-8 lg:p-10">
             <SectionEyebrow>{excursion.heroKicker}</SectionEyebrow>

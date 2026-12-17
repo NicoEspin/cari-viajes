@@ -210,6 +210,7 @@ function GalleryMarquee({
           key={`${direction}-${slide.id}-${index}`}
           slide={slide}
           size={size}
+          decorative={index >= slides.length}
         />
       ))}
     </div>
@@ -219,9 +220,11 @@ function GalleryMarquee({
 function GalleryCard({
   slide,
   size,
+  decorative,
 }: {
   slide: GallerySlide;
   size: "mobile" | "desktop";
+  decorative: boolean;
 }) {
   const sizeClassName =
     size === "mobile"
@@ -230,11 +233,12 @@ function GalleryCard({
 
   return (
     <article
+      aria-hidden={decorative || undefined}
       className={`gallery-card group relative overflow-hidden border border-white/10 bg-black/20 ${sizeClassName}`}
     >
       <Image
         src={slide.image}
-        alt={slide.alt}
+        alt={decorative ? "" : slide.alt}
         fill
         sizes={size === "mobile" ? "82vw" : "(min-width: 1024px) 30vw, 0px"}
         loading="lazy"

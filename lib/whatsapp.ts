@@ -4,7 +4,7 @@ const DEFAULT_GENERIC_MESSAGE =
 
 const rawNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? DEFAULT_WHATSAPP_NUMBER;
 
-const WHATSAPP_NUMBER = rawNumber.replace(/\D/g, "");
+export const whatsappNumber = rawNumber.replace(/\D/g, "");
 
 const excursionMessagesBySlug: Record<string, string> = {
   "city-tour-lacustre":
@@ -30,7 +30,7 @@ const excursionMessagesBySlug: Record<string, string> = {
 };
 
 export function generateWhatsAppLink(message = DEFAULT_GENERIC_MESSAGE): string {
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
 
 export const whatsappMessages = {

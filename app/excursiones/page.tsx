@@ -8,6 +8,7 @@ import {
   excursions,
 } from "@/content/excursions";
 import { buildMetadata, siteUrl } from "@/lib/metadata";
+import { JsonLd } from "@/components/ui/JsonLd";
 
 type SearchParams = Promise<{
   categoria?: string;
@@ -25,7 +26,7 @@ function sanitizeFilter(value: string | undefined, allowed: readonly { value: st
 export const metadata = buildMetadata({
   title: "Excursiones en Carlos Paz | Atractivos, full day y traslados",
   description:
-    "Explora excursiones en Carlos Paz, atractivos en la ciudad y traslados especiales con una experiencia editorial pensada para convertir por WhatsApp.",
+    "Compará excursiones desde Carlos Paz, paseos por el lago y salidas a las sierras. Consultá recorridos, traslados y disponibilidad por WhatsApp.",
   path: "/excursiones",
 });
 
@@ -51,10 +52,7 @@ export default async function ExcursionesPage({
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
-      />
+      <JsonLd data={itemListSchema} />
       <Navbar />
       <ExcursionsIndexPage category={category} rhythm={rhythm} />
       <Footer />

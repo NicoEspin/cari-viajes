@@ -67,7 +67,7 @@ export function SocialProofSection() {
               data-reveal
             >
               {/* Stars */}
-              <div className="mb-4 flex gap-1" aria-label="5 estrellas">
+              <div className="mb-4 flex gap-1" role="img" aria-label="5 estrellas">
                 {Array.from({ length: 5 }).map((_, i) => (
                   <svg key={i} className="h-3 w-3" viewBox="0 0 12 12" fill="#f4a623">
                     <path d="M6 0l1.5 4H12L8.5 6.5 10 11 6 8.5 2 11l1.5-4.5L0 4h4.5z" />

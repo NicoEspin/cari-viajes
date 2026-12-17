@@ -6,6 +6,8 @@ import { Navbar } from "@/components/layout/Navbar";
 import { WhatsAppFab } from "@/components/ui/WhatsAppFab";
 import { excursions, getExcursionBySlug } from "@/content/excursions";
 import { buildMetadata, siteUrl } from "@/lib/metadata";
+import { businessId } from "@/lib/structured-data";
+import { JsonLd } from "@/components/ui/JsonLd";
 
 type Params = Promise<{ id: string }>;
 
@@ -46,9 +48,19 @@ export default async function ExcursionDetailRoute({ params }: { params: Params 
     name: excursion.shortTitle,
     description: excursion.summary,
     touristType: excursion.category,
-    itinerary: excursion.itinerary.map((item) => item.title),
+    itinerary: {
+      "@type": "ItemList",
+      itemListOrder: "https://schema.org/ItemListOrderAscending",
+      itemListElement: excursion.itinerary.map((stop, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: stop.title,
+        description: stop.detail,
+      })),
+    },
     provider: {
       "@type": "TravelAgency",
+      "@id": businessId,
       name: "Cari Turismo",
       url: siteUrl,
     },
@@ -57,10 +69,7 @@ export default async function ExcursionDetailRoute({ params }: { params: Params 
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(detailSchema) }}
-      />
+      <JsonLd data={detailSchema} />
       <Navbar />
       <ExcursionDetailPage excursion={excursion} />
       <Footer />

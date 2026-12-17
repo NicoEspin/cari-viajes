@@ -155,7 +155,6 @@ function ExcursionCardHero({
     <Link
       href={`/excursiones/${experience.slug}`}
       className="experience-card group relative overflow-hidden bg-white transition-[transform,box-shadow,background-color] duration-500 hover:bg-[#FAFAF8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brand-primary)] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--neutral-50)] lg:row-span-2"
-      aria-label={`Ver excursion ${experience.title}`}
     >
       <div
         className="absolute inset-x-0 top-0 z-30 h-0.5 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"
@@ -298,7 +297,6 @@ function ExcursionCardSmall({
     <Link
       href={`/excursiones/${experience.slug}`}
       className="experience-card group relative overflow-hidden bg-white transition-[transform,box-shadow,background-color] duration-500 hover:bg-[#FAFAF8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--brand-primary)] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--neutral-50)]"
-      aria-label={`Ver excursion ${experience.title}`}
     >
       <div
         className="absolute inset-x-0 top-0 z-30 h-0.5 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"
