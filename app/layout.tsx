@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat, Playfair_Display } from "next/font/google";
 import "./globals.css";
-import { siteUrl } from "@/lib/metadata";
+import { buildMetadata, siteUrl } from "@/lib/metadata";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { siteSchema } from "@/lib/structured-data";
 
@@ -21,40 +21,16 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Excursiones en Carlos Paz | Cari Turismo · Guia Local",
-  description:
-    "Excursiones, city tours y traslados en Villa Carlos Paz con atencion personalizada y beneficios exclusivos. Escribinos por WhatsApp.",
+  ...buildMetadata({
+    title: "Cari Turismo | Excursiones y paseos en Carlos Paz",
+    description:
+      "Descubrí qué hacer en Carlos Paz con Cari Turismo: excursiones, city tours y traslados con asesoramiento local. Consultá disponibilidad por WhatsApp.",
+    path: "/",
+  }),
   icons: {
     icon: "/favicon.png",
     shortcut: "/favicon.png",
     apple: "/favicon.png",
-  },
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    title: "Excursiones en Carlos Paz | Cari Turismo",
-    description:
-      "Tu guia local para excursiones, atractivos y traslados en Villa Carlos Paz.",
-    url: siteUrl,
-    siteName: "Cari Turismo",
-    locale: "es_AR",
-    type: "website",
-    images: [
-      {
-        url: "/logo.png",
-        width: 1147,
-        height: 417,
-        alt: "Cari Turismo",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Excursiones en Carlos Paz | Cari Turismo",
-    description:
-      "Atencion personalizada para armar tu experiencia en Carlos Paz.",
-    images: ["/logo.png"],
   },
 };
 

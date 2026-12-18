@@ -211,7 +211,7 @@ export function HeroSection() {
         md:flex-row md:min-h-screen md:h-auto md:items-end md:px-10 md:pb-20 md:pt-28 md:scroll-mt-28"
     >
       <h1 id="home-heading" className="sr-only">
-        Carlos Paz se vive mejor cuando te guían bien.
+        Excursiones en Carlos Paz con Cari Turismo
       </h1>
       <div
         aria-hidden="true"

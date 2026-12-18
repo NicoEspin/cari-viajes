@@ -24,7 +24,7 @@ function sanitizeFilter(value: string | undefined, allowed: readonly { value: st
 }
 
 export const metadata = buildMetadata({
-  title: "Excursiones en Carlos Paz | Atractivos, full day y traslados",
+  title: "Excursiones en Carlos Paz | Paseos y salidas a las sierras",
   description:
     "Compará excursiones desde Carlos Paz, paseos por el lago y salidas a las sierras. Consultá recorridos, traslados y disponibilidad por WhatsApp.",
   path: "/excursiones",

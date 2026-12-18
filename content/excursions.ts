@@ -58,6 +58,7 @@ export type Excursion = {
   usefulInfo: ExcursionInfo[];
   relatedSlugs: string[];
   visual: ExcursionVisual;
+  seoHeading: string;
   seoTitle: string;
   seoDescription: string;
   whatsappMessage: string;
@@ -157,7 +158,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f5f0e8",
       },
     },
-    seoTitle: "City Tour Lacustre en Carlos Paz | Cari Turismo",
+    seoHeading: "City Tour Lacustre en Carlos Paz",
+    seoTitle: "City Tour Lacustre en Carlos Paz | Paseo por el lago",
     seoDescription:
       "Reserva el City Tour Lacustre en Carlos Paz con guia, musica en vivo y opcion de traslado. Un plan corto y premium para vivir el lago San Roque.",
   },
@@ -236,7 +238,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#eef8ff",
       },
     },
-    seoTitle: "Bar de Hielo en Carlos Paz | Mundo Irreal + Cari Turismo",
+    seoHeading: "Bar de Hielo en Carlos Paz: Mundo Irreal",
+    seoTitle: "Bar de Hielo Carlos Paz | Visita Mundo Irreal",
     seoDescription:
       "Conoce el Bar de Hielo de Carlos Paz con ingreso a Mundo Irreal, vestuario incluido y barra libre. Reserva facil por WhatsApp con Cari Turismo.",
   },
@@ -316,7 +319,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f8f7f1",
       },
     },
-    seoTitle: "Aerosilla en Carlos Paz | Vistas panoramicas con Cari Turismo",
+    seoHeading: "Aerosilla en Carlos Paz",
+    seoTitle: "Aerosilla Carlos Paz | Paseo y vistas panorámicas",
     seoDescription:
       "Subi a la Aerosilla de Carlos Paz con compra anticipada y opcion de traslado. Un clasico panoramico para ver la ciudad y el Valle de Punilla.",
   },
@@ -397,7 +401,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f7efe7",
       },
     },
-    seoTitle: "City Tour Turistico para grupos en Carlos Paz | Cari Turismo",
+    seoHeading: "City tour en Carlos Paz para grupos",
+    seoTitle: "City tour Carlos Paz para grupos | Recorrido guiado",
     seoDescription:
       "Organiza un City Tour Turistico para grupos en Carlos Paz con guia, show humoristico musical y servicio puerta a puerta desde el hotel.",
   },
@@ -477,7 +482,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#fbf5e8",
       },
     },
-    seoTitle: "Excursion Valle de Punilla | Medio dia desde Carlos Paz",
+    seoHeading: "Excursión al Valle de Punilla desde Carlos Paz",
+    seoTitle: "Excursión al Valle de Punilla desde Carlos Paz",
     seoDescription:
       "Descubre el Valle de Punilla en una excursion de medio dia desde Carlos Paz con puerta a puerta, paradas clasicas y opcion de sumar Los Cocos.",
   },
@@ -555,7 +561,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f4f8f2",
       },
     },
-    seoTitle: "Tren de las Sierras desde Carlos Paz | Cari Turismo",
+    seoHeading: "Tren de las Sierras desde Carlos Paz",
+    seoTitle: "Tren de las Sierras desde Carlos Paz | Excursión",
     seoDescription:
       "Descubri el Tren de las Sierras y recorre montanas, rios, valles y pueblos de Cordoba. Consulta disponibilidad y reserva con Cari Turismo.",
   },
@@ -638,7 +645,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f7fbf8",
       },
     },
-    seoTitle: "Dique Los Molinos y Villa General Belgrano | Cari Turismo",
+    seoHeading: "Dique Los Molinos y Villa General Belgrano desde Carlos Paz",
+    seoTitle: "Dique Los Molinos y Villa General Belgrano desde Carlos Paz",
     seoDescription:
       "Reserva la excursion de medio dia al Dique Los Molinos con Villa General Belgrano, degustacion artesanal y city tour por Alta Gracia.",
   },
@@ -729,7 +737,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f2f6ee",
       },
     },
-    seoTitle: "La Cumbrecita con Villa General Belgrano | Excursion full day",
+    seoHeading: "La Cumbrecita y Villa General Belgrano desde Carlos Paz",
+    seoTitle: "La Cumbrecita desde Carlos Paz con Villa General Belgrano",
     seoDescription:
       "Vive La Cumbrecita con Villa General Belgrano en una excursion full day desde Carlos Paz: senderos, cascada, degustacion y puerta a puerta.",
   },
@@ -811,7 +820,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f3f8f4",
       },
     },
-    seoTitle: "Excursion 7 Cascadas en La Falda | Cari Turismo",
+    seoHeading: "7 Cascadas en La Falda: excursión desde Carlos Paz",
+    seoTitle: "7 Cascadas La Falda | Excursión desde Carlos Paz",
     seoDescription:
       "Reserva la excursion 7 Cascadas en La Falda con recorrido por el perilago San Roque, parada en Cosquin y servicio puerta a puerta. Ideal para toda la familia en verano.",
   },
@@ -897,7 +907,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f5f1ff",
       },
     },
-    seoTitle: "Altas Cumbres con Los Tuneles | Excursion desde Carlos Paz",
+    seoHeading: "Altas Cumbres y Los Túneles desde Carlos Paz",
+    seoTitle: "Altas Cumbres y Los Túneles | Excursión desde Carlos Paz",
     seoDescription:
       "Descubre Altas Cumbres con Los Tuneles desde Carlos Paz. Una excursion full day con vistas imponentes, Mina Clavero y Cura Brochero.",
   },
@@ -981,7 +992,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#eefaf4",
       },
     },
-    seoTitle: "Cascada Escondida en Altas Cumbres | Turismo aventura",
+    seoHeading: "Cascada Escondida en Córdoba: Altas Cumbres",
+    seoTitle: "Cascada Escondida Córdoba | Excursión desde Carlos Paz",
     seoDescription:
       "Vive Cascada Escondida desde Carlos Paz con caminata, kayak, cabalgata y balneario. Disponible solo en verano con Cari Turismo.",
   },
@@ -1067,7 +1079,8 @@ const excursionRecords: ExcursionRecord[] = [
         contrast: "#f3f7fa",
       },
     },
-    seoTitle: "Traslados especiales en Carlos Paz | Cari Turismo",
+    seoHeading: "Traslados especiales en Carlos Paz",
+    seoTitle: "Traslados en Carlos Paz | Servicio a medida para grupos",
     seoDescription:
       "Coordina traslados especiales en Carlos Paz para turismo, eventos o grupos. Servicio comodo, seguro y a medida con conocimiento local.",
   },

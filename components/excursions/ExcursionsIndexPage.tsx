@@ -412,7 +412,7 @@ export function ExcursionsIndexPage({
             <Breadcrumbs className="mb-6" items={[{ name: "Inicio", path: "/" }, { name: "Excursiones", path: "/excursiones" }]} />
             <SectionEyebrow>Experiencias únicas</SectionEyebrow>
             <h1 className="mt-5 max-w-[12ch] font-display text-[clamp(3rem,7vw,6rem)] leading-[0.96] tracking-[-0.03em] text-white">
-              Excursiones desde Carlos Paz, a tu ritmo.
+              Excursiones en Carlos Paz y las sierras de Córdoba
             </h1>
           </div>
 

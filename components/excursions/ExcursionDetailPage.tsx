@@ -83,8 +83,8 @@ export function ExcursionDetailPage({ excursion }: { excursion: Excursion }) {
 
           <div className="mt-8 max-w-[720px] rounded-[28px] border border-white/12 bg-[rgba(5,8,7,0.3)] p-6 backdrop-blur-[6px] md:p-8 lg:p-10">
             <SectionEyebrow>{excursion.heroKicker}</SectionEyebrow>
-            <h1 className="mt-5 max-w-[11ch] font-display text-[clamp(3rem,7vw,6rem)] leading-[0.94] tracking-[-0.03em] text-white">
-              {excursion.shortTitle}
+            <h1 className="mt-5 max-w-[18ch] font-display text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.98] tracking-[-0.03em] text-white">
+              {excursion.seoHeading}
             </h1>
             <p className="mt-6 max-w-[56ch] text-[1rem] leading-8 text-white/80">{excursion.summary}</p>
             <div className="mt-6 flex flex-wrap gap-2">
