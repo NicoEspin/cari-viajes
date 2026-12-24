@@ -95,7 +95,7 @@ export function EditorialVisual({
 
         <div className="flex items-center justify-between gap-3 text-[0.68rem] text-white/55">
           <span className="h-px flex-1 bg-white/18" />
-          <span>{imageSrc ? "Asset conectado con fallback editorial" : "Placeholder editorial listo para reemplazar"}</span>
+          <span>{imageSrc ? "Cari Turismo" : "Ilustración de la experiencia"}</span>
         </div>
       </div>
     </div>

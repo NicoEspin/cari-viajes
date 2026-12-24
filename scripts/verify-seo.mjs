@@ -25,6 +25,8 @@ const expected = new Map([
 assert.equal(expected.size, canonicalPaths.length, "Every canonical page has expected SEO copy");
 const titles = new Set();
 const headings = new Set();
+const descriptions = new Set();
+const internalCopy = /fuente tipada|documento comercial original|Placeholder editorial|Asset conectado|CTA Final|Galeria Editorial|full day con narrativa/i;
 const plainText = (html) => html.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 
 for (const path of paths) {
@@ -37,8 +39,13 @@ for (const path of paths) {
   const copy = expected.get(canonicalPath);
   const h1s = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)];
   const pageTitles = [...html.matchAll(/<title>([\s\S]*?)<\/title>/g)];
+  const description = html.match(/<meta[^>]+name="description"[^>]+content="([^"]+)"/)?.[1];
   assert.equal(h1s.length, 1, `One H1 in server HTML: ${path}`);
   assert.equal(pageTitles.length, 1, `One title: ${path}`);
+  assert(description && description.length > 50, `Useful meta description: ${path}`);
+  assert(!internalCopy.test(html), `No development copy in public markup: ${path}`);
+  assert(!/noindex/i.test(response.headers.get("x-robots-tag") ?? ""), `No header indexing block: ${path}`);
+  assert(!/<meta[^>]+name="robots"[^>]+content="[^"]*noindex/i.test(html), `No meta indexing block: ${path}`);
   assert.equal(plainText(h1s[0][1]), copy.heading, `H1 copy: ${path}`);
   assert.equal(plainText(pageTitles[0][1]), copy.title, `Title copy: ${path}`);
   assert(html.includes(`property="og:title" content="${copy.title}"`), `Open Graph title: ${path}`);
@@ -48,6 +55,8 @@ for (const path of paths) {
     assert(!headings.has(copy.heading), `Unique H1: ${path}`);
     titles.add(copy.title);
     headings.add(copy.heading);
+    assert(!descriptions.has(description), `Unique meta description: ${path}`);
+    descriptions.add(description);
   }
   assert(!/https:\/\/cariturismo\.com(?!\.ar)/.test(html), `Old domain: ${path}`);
   const canonical = html.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/)?.[1];
@@ -68,13 +77,34 @@ for (const path of paths) {
     assert.equal(trip?.itinerary["@type"], "ItemList");
     assert(trip.itinerary.itemListElement.every((stop, index) => stop["@type"] === "ListItem" && stop.position === index + 1));
   }
+  if (canonicalPath === "/excursiones") {
+    const list = blocks.find((block) => block["@type"] === "ItemList");
+    assert(list, `Catalogue structured data: ${path}`);
+    const mainHtml = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
+    const visibleSlugs = [...mainHtml.matchAll(/href="\/excursiones\/([^"?#]+)"/g)].map((match) => match[1]);
+    const uniqueSlugs = [...new Set(visibleSlugs)];
+    const schemaSlugs = list.itemListElement.map((item) => item.url.split("/").at(-1));
+    assert.deepEqual([...schemaSlugs].sort(), [...uniqueSlugs].sort(), `Structured data matches visible excursions: ${path}`);
+    for (const slug of uniqueSlugs) {
+      const headingText = expected.get(`/excursiones/${slug}`);
+      assert(headingText, `Known excursion link: ${slug}`);
+    }
+    if (!path.includes("?")) {
+      assert(html.includes('id="comparison-title"'), "Server-rendered excursion comparison");
+      assert.equal(uniqueSlugs.length, slugs.length, "All excursion pages linked from catalogue");
+    }
+  }
 }
 
 const sitemap = await (await fetch(new URL("/sitemap.xml", base))).text();
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 assert.equal(urls.length, canonicalPaths.length);
 assert(urls.every((url) => url.startsWith(`${origin}/`)));
+assert.equal(new Set(urls).size, urls.length, "No duplicate sitemap URLs");
+assert(!sitemap.includes("<lastmod>"), "No invented sitemap modification dates");
 const robots = await (await fetch(new URL("/robots.txt", base))).text();
 assert(robots.includes(`Sitemap: ${origin}/sitemap.xml`));
-assert.equal((await fetch(new URL("/excursiones/no-existe-auditoria", base))).status, 404);
-console.log(`SEO verified: ${canonicalPaths.length} canonical pages + ${filteredPaths.length} filter combinations (${paths.length} URLs, including all 17 reported). One server-rendered H1 and title per URL; exact copy, unique canonical-page titles/headings, social titles, canonicals, shared entity, breadcrumbs, itineraries, sitemap and 404.`);
+const missing = await fetch(new URL("/excursiones/no-existe-auditoria", base));
+assert.equal(missing.status, 404);
+assert(/name="robots" content="[^"]*noindex/.test(await missing.text()), "404 excluded from indexing");
+console.log(`SEO verified: ${canonicalPaths.length} canonical pages + ${filteredPaths.length} filter combinations (${paths.length} URLs). Server-rendered H1/title, unique descriptions, no internal copy or indexing blocks, social metadata, canonicals, structured data matching visible excursions, comparison links, sitemap and non-indexable 404.`);

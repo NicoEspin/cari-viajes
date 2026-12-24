@@ -67,15 +67,15 @@ export type Excursion = {
 type ExcursionRecord = Omit<Excursion, "whatsappMessage">;
 
 export const excursionCategoryLabels: Record<ExcursionCategory, string> = {
-  atraccion: "Atraccion",
-  excursion: "Excursion",
+  atraccion: "Atracción",
+  excursion: "Excursión",
   traslado: "Traslado",
 };
 
 export const excursionRhythmLabels: Record<ExcursionRhythm, string> = {
   ciudad: "Ciudad",
-  "medio-dia": "Medio dia",
-  "dia-completo": "Dia completo",
+  "medio-dia": "Medio día",
+  "dia-completo": "Día completo",
   aventura: "Aventura",
   grupos: "Grupos",
   "a-medida": "A medida",
@@ -150,7 +150,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "San Roque",
       scene: "Reflejos, cubierta y ciudad baja",
-      alt: "Placeholder editorial del City Tour Lacustre en el lago San Roque",
+      alt: "Ilustración del City Tour Lacustre en el lago San Roque",
       palette: {
         base: "#123b47",
         accent: "#fccb3e",
@@ -161,7 +161,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "City Tour Lacustre en Carlos Paz",
     seoTitle: "City Tour Lacustre en Carlos Paz | Paseo por el lago",
     seoDescription:
-      "Reserva el City Tour Lacustre en Carlos Paz con guia, musica en vivo y opcion de traslado. Un plan corto y premium para vivir el lago San Roque.",
+      "Conocé el lago San Roque con el City Tour Lacustre en Carlos Paz. Consultá duración, recorrido, disponibilidad y traslado opcional por WhatsApp.",
   },
   {
     slug: "bar-de-hielo",
@@ -230,7 +230,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "Bajo cero",
       scene: "Cristales, neon y barra esculpida",
-      alt: "Placeholder editorial del Bar de Hielo y Mundo Irreal en Carlos Paz",
+      alt: "Ilustración del Bar de Hielo y Mundo Irreal en Carlos Paz",
       palette: {
         base: "#11273e",
         accent: "#ecf93e",
@@ -241,7 +241,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "Bar de Hielo en Carlos Paz: Mundo Irreal",
     seoTitle: "Bar de Hielo Carlos Paz | Visita Mundo Irreal",
     seoDescription:
-      "Conoce el Bar de Hielo de Carlos Paz con ingreso a Mundo Irreal, vestuario incluido y barra libre. Reserva facil por WhatsApp con Cari Turismo.",
+      "Conocé el Bar de Hielo y Mundo Irreal en Carlos Paz. Revisá qué incluye la experiencia y consultá horarios, disponibilidad y tarifas por WhatsApp.",
   },
   {
     slug: "aerosilla",
@@ -263,7 +263,7 @@ const excursionRecords: ExcursionRecord[] = [
     featuredCollection: false,
     heroKicker: "Icono local",
     manifest:
-      "Una clasica de Carlos Paz resuelta con timing: subir, mirar, caminar y bajar sin perder tiempo en boleteria.",
+      "Un paseo para ver Carlos Paz desde arriba y recorrer los miradores del complejo.",
     includes: [
       "Ascenso en aerosilla al punto panoramico",
       "Vista panoramica de la ciudad y del Valle de Punilla",
@@ -311,7 +311,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "Altura",
       scene: "Cabinas, sierra y trama urbana",
-      alt: "Placeholder editorial de la Aerosilla con vistas panoramicas de Carlos Paz",
+      alt: "Ilustración de la Aerosilla con vistas panoramicas de Carlos Paz",
       palette: {
         base: "#284131",
         accent: "#fccb3e",
@@ -322,7 +322,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "Aerosilla en Carlos Paz",
     seoTitle: "Aerosilla Carlos Paz | Paseo y vistas panorámicas",
     seoDescription:
-      "Subi a la Aerosilla de Carlos Paz con compra anticipada y opcion de traslado. Un clasico panoramico para ver la ciudad y el Valle de Punilla.",
+      "Descubrí la Aerosilla de Carlos Paz y sus vistas de la ciudad y el Valle de Punilla. Consultá entradas, disponibilidad y opciones de traslado.",
   },
   {
     slug: "city-bus-turistico-grupos",
@@ -364,7 +364,7 @@ const excursionRecords: ExcursionRecord[] = [
     ],
     itinerary: [
       {
-        title: "Pickup del grupo",
+        title: "Retiro del grupo",
         detail: "Coordinacion puerta a puerta segun hotel o punto acordado.",
       },
       {
@@ -393,7 +393,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "Ruta urbana",
       scene: "Bus, marquesinas y carteles de ruta",
-      alt: "Placeholder editorial del City Tour Turistico para grupos en Carlos Paz",
+      alt: "Ilustración del City Tour Turistico para grupos en Carlos Paz",
       palette: {
         base: "#4b2f1f",
         accent: "#fccb3e",
@@ -404,7 +404,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "City tour en Carlos Paz para grupos",
     seoTitle: "City tour Carlos Paz para grupos | Recorrido guiado",
     seoDescription:
-      "Organiza un City Tour Turistico para grupos en Carlos Paz con guia, show humoristico musical y servicio puerta a puerta desde el hotel.",
+      "Organizá un city tour para grupos en Carlos Paz. Conocé el recorrido y consultá horarios, retiro por hotel y disponibilidad con Cari Turismo.",
   },
   {
     slug: "valle-de-punilla",
@@ -474,7 +474,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "Punilla",
       scene: "Ruta serrana, estaciones y pueblos clasicos",
-      alt: "Placeholder editorial de la excursion Valle de Punilla",
+      alt: "Ilustración de la excursion Valle de Punilla",
       palette: {
         base: "#5d3f24",
         accent: "#ecf93e",
@@ -485,7 +485,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "Excursión al Valle de Punilla desde Carlos Paz",
     seoTitle: "Excursión al Valle de Punilla desde Carlos Paz",
     seoDescription:
-      "Descubre el Valle de Punilla en una excursion de medio dia desde Carlos Paz con puerta a puerta, paradas clasicas y opcion de sumar Los Cocos.",
+      "Recorré el Valle de Punilla en una excursión de medio día desde Carlos Paz. Conocé las paradas y consultá traslados, opcionales y disponibilidad.",
   },
   {
     slug: "tren-de-las-sierras",
@@ -564,7 +564,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "Tren de las Sierras desde Carlos Paz",
     seoTitle: "Tren de las Sierras desde Carlos Paz | Excursión",
     seoDescription:
-      "Descubri el Tren de las Sierras y recorre montanas, rios, valles y pueblos de Cordoba. Consulta disponibilidad y reserva con Cari Turismo.",
+      "Conocé la propuesta del Tren de las Sierras en Córdoba. Consultá recorrido, horarios, disponibilidad y coordinación desde Carlos Paz con Cari Turismo.",
   },
   {
     slug: "dique-los-molinos-villa-general-belgrano",
@@ -637,7 +637,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "Calamuchita",
       scene: "Agua quieta, mesa regional y avenida centroeuropea",
-      alt: "Placeholder editorial de la excursion al Dique Los Molinos con Villa General Belgrano",
+      alt: "Ilustración de la excursion al Dique Los Molinos con Villa General Belgrano",
       palette: {
         base: "#24534a",
         accent: "#fccb3e",
@@ -648,7 +648,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "Dique Los Molinos y Villa General Belgrano desde Carlos Paz",
     seoTitle: "Dique Los Molinos y Villa General Belgrano desde Carlos Paz",
     seoDescription:
-      "Reserva la excursion de medio dia al Dique Los Molinos con Villa General Belgrano, degustacion artesanal y city tour por Alta Gracia.",
+      "Excursión al Dique Los Molinos y Villa General Belgrano desde Carlos Paz, con paso por Alta Gracia. Consultá recorrido, horarios y disponibilidad.",
   },
   {
     slug: "la-cumbrecita-villa-general-belgrano",
@@ -666,12 +666,12 @@ const excursionRecords: ExcursionRecord[] = [
     availability: "Temporada regular",
     location:
       "Alta Gracia · Dique Los Molinos · La Cumbrecita · Villa General Belgrano",
-    badge: "Full day",
+    badge: "Día completo",
     featuredHome: true,
     featuredCollection: true,
     heroKicker: "Dia completo",
     manifest:
-      "Un full day con narrativa: historia, sabores, caminata y un cierre con identidad propia. Nada esta puesto porque si.",
+      "Un día completo para recorrer Alta Gracia, el Dique Los Molinos, La Cumbrecita y Villa General Belgrano, con tiempo para caminar y conocer cada lugar.",
     includes: [
       "City tour por Alta Gracia",
       "Visita al Dique Los Molinos",
@@ -716,7 +716,7 @@ const excursionRecords: ExcursionRecord[] = [
     usefulInfo: [
       {
         label: "Ideal para",
-        value: "Quien quiere caminar, mirar y hacer un full day con variedad",
+        value: "Quien quiere caminar y conocer varios destinos en un día completo",
       },
       { label: "Salida", value: "8:00 hs aprox." },
       { label: "Regreso", value: "19:30 hs aprox." },
@@ -729,7 +729,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "Bosque peatonal",
       scene: "Senderos, madera y luz filtrada",
-      alt: "Placeholder editorial de la excursion a La Cumbrecita y Villa General Belgrano",
+      alt: "Ilustración de la excursion a La Cumbrecita y Villa General Belgrano",
       palette: {
         base: "#203b2b",
         accent: "#ecf93e",
@@ -740,7 +740,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "La Cumbrecita y Villa General Belgrano desde Carlos Paz",
     seoTitle: "La Cumbrecita desde Carlos Paz con Villa General Belgrano",
     seoDescription:
-      "Vive La Cumbrecita con Villa General Belgrano en una excursion full day desde Carlos Paz: senderos, cascada, degustacion y puerta a puerta.",
+      "Visitá La Cumbrecita y Villa General Belgrano en una excursión de día completo desde Carlos Paz. Conocé el recorrido y consultá disponibilidad.",
   },
   {
     slug: "7-cascadas",
@@ -812,7 +812,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "La Falda",
       scene: "Cascadas, verano serrano y complejo al aire libre",
-      alt: "Placeholder editorial de la excursion 7 Cascadas en La Falda",
+      alt: "Ilustración de la excursion 7 Cascadas en La Falda",
       palette: {
         base: "#23443a",
         accent: "#ecf93e",
@@ -823,7 +823,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "7 Cascadas en La Falda: excursión desde Carlos Paz",
     seoTitle: "7 Cascadas La Falda | Excursión desde Carlos Paz",
     seoDescription:
-      "Reserva la excursion 7 Cascadas en La Falda con recorrido por el perilago San Roque, parada en Cosquin y servicio puerta a puerta. Ideal para toda la familia en verano.",
+      "Visitá 7 Cascadas en La Falda desde Carlos Paz. Conocé el recorrido por el perilago San Roque y Cosquín, y consultá fechas, traslados y disponibilidad.",
   },
   {
     slug: "altas-cumbres-tuneles",
@@ -899,7 +899,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "1450 msnm",
       scene: "Cornisas, tuneles y horizonte abierto",
-      alt: "Placeholder editorial de la excursion Altas Cumbres con Los Tuneles",
+      alt: "Ilustración de la excursion Altas Cumbres con Los Tuneles",
       palette: {
         base: "#241d3f",
         accent: "#fccb3e",
@@ -910,7 +910,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "Altas Cumbres y Los Túneles desde Carlos Paz",
     seoTitle: "Altas Cumbres y Los Túneles | Excursión desde Carlos Paz",
     seoDescription:
-      "Descubre Altas Cumbres con Los Tuneles desde Carlos Paz. Una excursion full day con vistas imponentes, Mina Clavero y Cura Brochero.",
+      "Recorré Altas Cumbres y Los Túneles en una excursión de día completo desde Carlos Paz. Consultá paradas, horarios, traslados y disponibilidad.",
   },
   {
     slug: "cascada-escondida",
@@ -984,7 +984,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "Caverna natural",
       scene: "Granito oscuro, espejo de agua y vegetacion cerrada",
-      alt: "Placeholder editorial de la excursion Cascada Escondida en Altas Cumbres",
+      alt: "Ilustración de la excursion Cascada Escondida en Altas Cumbres",
       palette: {
         base: "#15362a",
         accent: "#ecf93e",
@@ -995,13 +995,13 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "Cascada Escondida en Córdoba: Altas Cumbres",
     seoTitle: "Cascada Escondida Córdoba | Excursión desde Carlos Paz",
     seoDescription:
-      "Vive Cascada Escondida desde Carlos Paz con caminata, kayak, cabalgata y balneario. Disponible solo en verano con Cari Turismo.",
+      "Conocé Cascada Escondida en Altas Cumbres desde Carlos Paz. Consultá recorrido, caminata, actividades incluidas y disponibilidad con Cari Turismo.",
   },
   {
     slug: "traslados-especiales",
     title: "Traslados Especiales",
     shortTitle: "Traslados Especiales",
-    editorialTitle: "La logistica tambien puede sentirse premium.",
+    editorialTitle: "Un traslado organizado según tu viaje.",
     teaser:
       "Vehiculos para viajes turisticos, eventos, movimientos corporativos o recorridos personalizados con atencion profesional y puntualidad.",
     summary:
@@ -1045,7 +1045,7 @@ const excursionRecords: ExcursionRecord[] = [
           "Definicion de horarios, cantidad de pasajeros, equipaje y puntos clave.",
       },
       {
-        title: "Curaduria de vehiculo",
+        title: "Elección del vehículo",
         detail:
           "Asignacion del tipo de movilidad mas conveniente para el plan.",
       },
@@ -1071,7 +1071,7 @@ const excursionRecords: ExcursionRecord[] = [
     visual: {
       eyebrow: "Movilidad",
       scene: "Ruta nocturna, luces bajas y servicio puerta a puerta",
-      alt: "Placeholder editorial de Traslados Especiales de Cari Turismo",
+      alt: "Ilustración de Traslados Especiales de Cari Turismo",
       palette: {
         base: "#1f2937",
         accent: "#fccb3e",
@@ -1082,7 +1082,7 @@ const excursionRecords: ExcursionRecord[] = [
     seoHeading: "Traslados especiales en Carlos Paz",
     seoTitle: "Traslados en Carlos Paz | Servicio a medida para grupos",
     seoDescription:
-      "Coordina traslados especiales en Carlos Paz para turismo, eventos o grupos. Servicio comodo, seguro y a medida con conocimiento local.",
+      "Consultá traslados especiales en Carlos Paz para turismo, eventos o grupos. Contanos origen, destino, fecha y cantidad de pasajeros para cotizar.",
   },
 ];
 

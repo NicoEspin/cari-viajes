@@ -27,26 +27,26 @@ export function ExcursionEditorialGallery({ excursion, media }: ExcursionEditori
     media.gallerySource === "real"
       ? "Postales reales del recorrido"
       : media.gallerySource === "partial-fallback"
-        ? "Visuales reales del recorrido con apoyo editorial en escenas puntuales"
-        : "Visuales editoriales para presentar este servicio mientras se completa la galeria real";
+        ? "Imágenes del destino e ilustraciones de referencia"
+        : "Imágenes ilustrativas del servicio";
 
   return (
     <section className="px-5 py-16 md:px-10 md:py-20" aria-labelledby="excursion-gallery-title">
       <div className="mx-auto max-w-[1280px] space-y-8 md:space-y-10 xl:max-w-[1340px]">
         <div className="grid gap-6 border-b border-[var(--border-default)] pb-8 lg:grid-cols-[0.68fr_1.32fr] lg:items-end">
           <div>
-            <SectionEyebrow>Galeria Editorial</SectionEyebrow>
+            <SectionEyebrow>La experiencia en imágenes</SectionEyebrow>
             <h2
               id="excursion-gallery-title"
               className="mt-4 max-w-[10ch] font-display text-[2rem] leading-[1.02] text-[var(--text-primary)] md:text-[2.8rem]"
             >
-              Asi se vive {excursion.shortTitle}.
+              Conocé {excursion.shortTitle}.
             </h2>
           </div>
 
           <div className="space-y-4">
             <p className="max-w-[58ch] text-[0.98rem] leading-8 text-[var(--text-secondary)]">
-              Un vistazo rapido para sentir el ritmo, el paisaje y la energia de la salida antes de pasar a disponibilidad, pickup y detalles finos por WhatsApp.
+              Mirá las imágenes de {excursion.shortTitle} y consultanos por WhatsApp para confirmar horarios, disponibilidad y opciones de traslado para tus fechas.
             </p>
             <p className="text-[0.66rem] tracking-[0.18em] uppercase text-[var(--text-muted)]">{sourceNote}</p>
           </div>
@@ -169,9 +169,9 @@ function DesktopGalleryCard({
 
       <div className={`absolute inset-x-0 bottom-0 z-10 transition-all duration-500 group-hover:translate-y-3 group-hover:opacity-0 group-focus-visible:translate-y-3 group-focus-visible:opacity-0 ${hero ? "p-10" : "p-7"}`}>
         <p className="mb-3 text-[10px] tracking-[0.2em] uppercase text-white/72">{orderLabel}</p>
-        <h3 className={`font-display font-light leading-[0.98] text-white ${hero ? "max-w-[9ch] text-[50px]" : "max-w-[10ch] text-[28px]"}`}>
+        <p aria-hidden="true" className={`font-display font-light leading-[0.98] text-white ${hero ? "max-w-[9ch] text-[50px]" : "max-w-[10ch] text-[28px]"}`}>
           {copy.title}
-        </h3>
+        </p>
       </div>
 
       <div className={`absolute inset-0 z-20 flex translate-y-8 flex-col justify-end bg-[linear-gradient(180deg,rgba(250,250,248,0.08)_0%,rgba(250,250,248,0.96)_34%,#FAFAF8_100%)] opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100 ${hero ? "p-12" : "p-7"}`}>
@@ -220,7 +220,7 @@ function GalleryCtaBar({ excursion, className }: { excursion: Excursion; classNa
           <WhatsAppButton
             message={excursion.whatsappMessage}
             className={`${editorialSquareWhatsAppButtonClassName} w-full px-6 text-[0.72rem]`}
-            ariaLabel={`Consultar ${excursion.shortTitle} debajo de la galeria editorial por WhatsApp`}
+            ariaLabel={`Consultar horarios y disponibilidad de ${excursion.shortTitle} por WhatsApp`}
           >
             Hablar por WhatsApp sobre esta salida
           </WhatsAppButton>

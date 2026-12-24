@@ -13,5 +13,5 @@ export const footerLinks: NavigationLink[] = [
   { label: "Inicio", href: "/" },
   { label: "Excursiones", href: "/excursiones" },
   { label: "Atractivos", href: "/excursiones?categoria=atraccion" },
-  { label: "Traslados", href: "/excursiones?categoria=traslado" },
+  { label: "Traslados", href: "/excursiones/traslados-especiales" },
 ];

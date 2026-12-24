@@ -5,7 +5,7 @@ import { WhatsAppFab } from "@/components/ui/WhatsAppFab";
 import {
   excursionCategoryFilters,
   excursionRhythmFilters,
-  excursions,
+  getFilteredExcursions,
 } from "@/content/excursions";
 import { buildMetadata, siteUrl } from "@/lib/metadata";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -42,7 +42,7 @@ export default async function ExcursionesPage({
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    itemListElement: excursions.map((excursion, index) => ({
+    itemListElement: getFilteredExcursions(category, rhythm).map((excursion, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: excursion.shortTitle,

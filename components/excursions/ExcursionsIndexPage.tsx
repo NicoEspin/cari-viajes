@@ -20,22 +20,23 @@ import { SectionEyebrow } from "@/components/ui/SectionEyebrow";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { EditorialVisual } from "@/components/ui/EditorialVisual";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { ExcursionComparison } from "@/components/excursions/ExcursionComparison";
 
 const BENEFITS = [
   {
-    title: "Asesoria real, no catalogo frio",
+    title: "Elegí con información clara",
     description:
-      "Cada salida esta curada para que el viaje arranque con criterio y no con veinte opciones iguales compitiendo por atencion.",
+      "Revisá el recorrido, la duración y las actividades de cada salida antes de decidir qué sumar a tu viaje.",
   },
   {
-    title: "Puerta a puerta cuando suma valor",
+    title: "Consultá las opciones de traslado",
     description:
-      "Varias salidas salen desde tu hotel o suman traslado opcional para que el plan siga liviano de punta a punta.",
+      "En cada ficha indicamos si el traslado forma parte de la propuesta o se consulta aparte. Confirmá el retiro para tu alojamiento antes de reservar.",
   },
   {
-    title: "Beneficios cruzados en ciudad",
+    title: "Confirmá antes de reservar",
     description:
-      "Comprando excursiones de medio dia o dia completo accedes a ventajas exclusivas en actividades urbanas seleccionadas.",
+      "Escribinos con tus fechas y la cantidad de personas para consultar disponibilidad, tarifa y condiciones de la experiencia que elegiste.",
   },
 ];
 
@@ -99,6 +100,8 @@ function FilterPill({ href, active, label }: { href: string; active: boolean; la
       href={href}
       replace
       scroll={false}
+      prefetch={false}
+      aria-current={active ? "true" : undefined}
       className={`inline-flex min-h-11 items-center border px-4 py-2 text-[0.68rem] font-semibold tracking-[0.18em] uppercase transition-all duration-200 ${
         active
           ? "border-[var(--brand-primary)] bg-[var(--brand-primary)] text-white"
@@ -156,9 +159,9 @@ function ExcursionMediaPanel({
         className={`absolute inset-x-0 bottom-0 p-5 text-white md:p-6 ${overlayContentClassName ?? ""}`}
       >
         <p className="text-[0.58rem] tracking-[0.24em] uppercase text-white/72">{meta}</p>
-        <h3 className="mt-3 max-w-[12ch] font-display text-[1.8rem] leading-[0.98] md:text-[2.3rem]">
+        <p className="mt-3 max-w-[12ch] font-display text-[1.8rem] leading-[0.98] md:text-[2.3rem]">
           {title}
-        </h3>
+        </p>
       </div>
     </div>
   );
@@ -183,18 +186,17 @@ function ExcursionEditorialCard({
                 src={asset.image}
                 alt={getExcursionAlt(excursion)}
                 fill
-                priority
                 sizes="(max-width: 1023px) 100vw, 56vw"
                 className="object-cover"
                 style={{ objectPosition: asset.objectPosition ?? "center center" }}
               />
             </div>
             <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[linear-gradient(90deg,rgba(252,203,62,0.85),rgba(4,139,114,0.75),transparent)]" />
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[rgba(7,12,17,0.62)] via-[rgba(7,12,17,0.18)] to-transparent p-6 text-white lg:hidden md:p-7">
+            <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[rgba(7,12,17,0.62)] via-[rgba(7,12,17,0.18)] to-transparent p-6 text-white lg:hidden md:p-7">
               <p className="text-[0.58rem] tracking-[0.24em] uppercase text-white/72">{priority}</p>
-              <h2 className="mt-3 max-w-[11ch] font-display text-[2rem] leading-[0.98] md:text-[2.6rem]">
+              <p className="mt-3 max-w-[11ch] font-display text-[2rem] leading-[0.98] md:text-[2.6rem]">
                 {excursion.shortTitle}
-              </h2>
+              </p>
             </div>
             <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-black/5" />
           </>
@@ -229,6 +231,7 @@ function ExcursionEditorialCard({
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
           <Link
             href={`/excursiones/${excursion.slug}`}
+            aria-label={`Ver recorrido de ${excursion.shortTitle}`}
             className={excursionDetailCtaClassName}
           >
             Ver detalle
@@ -265,13 +268,13 @@ function ExcursionRailCard({ excursion, index }: { excursion: Excursion; index: 
               />
             </div>
             <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[linear-gradient(90deg,rgba(252,203,62,0.85),rgba(4,139,114,0.75),transparent)]" />
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[rgba(7,12,17,0.6)] via-[rgba(7,12,17,0.16)] to-transparent p-5 text-white md:hidden">
+            <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[rgba(7,12,17,0.6)] via-[rgba(7,12,17,0.16)] to-transparent p-5 text-white md:hidden">
               <p className="text-[0.58rem] tracking-[0.22em] uppercase text-white/72">
                 {String(index + 2).padStart(2, "0")}
               </p>
-              <h3 className="mt-3 max-w-[12ch] font-display text-[1.85rem] leading-[1.02]">
+              <p className="mt-3 max-w-[12ch] font-display text-[1.85rem] leading-[1.02]">
                 {excursion.shortTitle}
-              </h3>
+              </p>
             </div>
           </>
         ) : (
@@ -287,9 +290,9 @@ function ExcursionRailCard({ excursion, index }: { excursion: Excursion; index: 
         <p className="text-[0.62rem] tracking-[0.22em] uppercase text-[var(--text-muted)]">
           {String(index + 2).padStart(2, "0")}
         </p>
-        <h3 className="mt-4 font-display text-[1.8rem] leading-[1.04] text-[var(--text-primary)]">
+        <h2 className="mt-4 font-display text-[1.8rem] leading-[1.04] text-[var(--text-primary)]">
           {excursion.shortTitle}
-        </h3>
+        </h2>
         <p className="mt-3 text-sm leading-7 text-[var(--text-secondary)]">{excursion.teaser}</p>
         <div className="mt-5 flex flex-wrap gap-2 text-[0.62rem] tracking-[0.18em] uppercase text-[var(--text-muted)]">
           <span className="border border-[var(--border-default)] px-3 py-1">
@@ -300,6 +303,7 @@ function ExcursionRailCard({ excursion, index }: { excursion: Excursion; index: 
         <div className="mt-6 flex flex-col gap-3">
           <Link
             href={`/excursiones/${excursion.slug}`}
+            aria-label={`Ver recorrido de ${excursion.shortTitle}`}
             className={excursionDetailCtaClassName}
           >
             Ver recorrido
@@ -338,9 +342,9 @@ function ExcursionSplitCard({ excursion, mirrored }: { excursion: Excursion; mir
           <span>•</span>
           <span>{excursion.duration}</span>
         </div>
-        <h3 className="mt-5 font-display text-[2rem] leading-[1.02] text-[var(--text-primary)] md:text-[2.5rem]">
+        <h2 className="mt-5 font-display text-[2rem] leading-[1.02] text-[var(--text-primary)] md:text-[2.5rem]">
           {excursion.shortTitle}
-        </h3>
+        </h2>
         <p className="mt-4 max-w-[56ch] text-sm leading-7 text-[var(--text-secondary)] md:text-[0.95rem]">
           {excursion.summary}
         </p>
@@ -354,6 +358,7 @@ function ExcursionSplitCard({ excursion, mirrored }: { excursion: Excursion; mir
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
           <Link
             href={`/excursiones/${excursion.slug}`}
+            aria-label={`Ver recorrido de ${excursion.shortTitle}`}
             className={excursionDetailCtaClassName}
           >
             Abrir ficha completa
@@ -425,7 +430,7 @@ export function ExcursionsIndexPage({
               <div className="flex flex-wrap gap-3 text-[0.66rem] tracking-[0.2em] uppercase text-[rgba(245,240,232,0.52)]">
                 <span>{filtered.length} experiencias activas</span>
                 <span aria-hidden="true">•</span>
-                <span>Curaduria local</span>
+                <span>Villa Carlos Paz, Córdoba</span>
               </div>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <WhatsAppButton
@@ -455,7 +460,7 @@ export function ExcursionsIndexPage({
             <div>
               <SectionEyebrow>Filtros de búsqueda</SectionEyebrow>
               <h2 className="mt-4 font-display text-[2rem] leading-[1.02] text-[var(--text-primary)] md:text-[2.8rem]">
-                Elegi por tipo de salida o por ritmo.
+                Elegí por tipo de salida o por duración.
               </h2>
             </div>
             <div className="space-y-4">
@@ -532,17 +537,19 @@ export function ExcursionsIndexPage({
         </div>
       </section>
 
+      {category === "all" && rhythm === "all" ? <ExcursionComparison /> : null}
+
       <section className="border-y border-[var(--border-default)] bg-white px-5 py-16 md:px-10 md:py-20">
         <div className="mx-auto max-w-[1200px]">
           <div className="grid gap-8 border-b border-[var(--border-default)] pb-8 lg:grid-cols-[0.62fr_1.38fr] lg:items-end">
             <div>
               <SectionEyebrow>Beneficios</SectionEyebrow>
               <h2 className="mt-4 font-display text-[2rem] leading-[1.02] text-[var(--text-primary)] md:text-[2.8rem]">
-                La diferencia esta en como se arma el plan.
+                Lo que conviene saber antes de salir.
               </h2>
             </div>
             <p className="max-w-[52ch] text-[0.96rem] leading-8 text-[var(--text-secondary)]">
-              La data sale del documento comercial original, pero ahora vive ordenada en una sola fuente tipada para que home, listado y detalle hablen el mismo idioma.
+              Para elegir una excursión en Carlos Paz, compará cuánto tiempo tenés, qué lugares querés conocer y cómo vas a llegar. Consultanos para confirmar los detalles de tu salida.
             </p>
           </div>
           <div className="mt-8 grid gap-px overflow-hidden border border-[var(--border-default)] bg-[var(--border-default)] md:grid-cols-3">
@@ -561,7 +568,7 @@ export function ExcursionsIndexPage({
       <section className="px-5 py-16 md:px-10 md:py-20">
         <div className="mx-auto grid max-w-[1200px] gap-8 border border-[var(--border-default)] bg-[var(--neutral-950)] px-6 py-8 text-white md:px-10 md:py-10 lg:grid-cols-[1fr_auto] lg:items-center">
           <div>
-            <SectionEyebrow>WhatsApp Primero</SectionEyebrow>
+            <SectionEyebrow>Armá tu viaje</SectionEyebrow>
             <h2 className="mt-4 font-display text-[2.2rem] leading-[1.02] md:text-[3.3rem]">
               Si ya viste lo suficiente, lo resolvemos en un mensaje.
             </h2>
@@ -581,7 +588,7 @@ export function ExcursionsIndexPage({
               href="/"
               className={editorialSquareDarkGhostCtaClassName}
             >
-              Volver a la home
+              Volver al inicio
             </Link>
           </div>
         </div>

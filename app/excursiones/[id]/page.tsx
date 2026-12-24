@@ -20,11 +20,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const excursion = getExcursionBySlug(id);
 
   if (!excursion) {
-    return buildMetadata({
-      title: "Excursion no encontrada | Cari Turismo",
-      description: "La excursion solicitada no existe o fue removida.",
-      path: "/excursiones",
-    });
+    notFound();
   }
 
   return buildMetadata({

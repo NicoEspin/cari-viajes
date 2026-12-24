@@ -12,11 +12,13 @@ Este documento incluye la home, el catálogo y las 12 experiencias que figuran a
 
 **Cómo avanzar sin responder todo de una vez**
 
-1. Empezá por la marca, contacto, condiciones generales y Bar de Hielo.
-2. Seguí con las salidas que más vendés o querés impulsar y completá el resto del catálogo.
-3. Cerrá con historias, fotos, recomendaciones locales y datos de medición.
+1. Para una primera charla, respondé M01, M02, M04, M07, VOZ01, VOZ02, VOZ03, VOZ04, VOZ06, VOZ07, P02 y W01. Con eso empezamos a conocerte y a escuchar cómo hablás. Podés hacerlo en varios audios.
+2. Después completá contacto, condiciones generales y las dos o tres salidas que más vendés o querés impulsar. Si te resulta igual de importante, empezá por Bar de Hielo.
+3. Seguí con el resto de las experiencias, historias, fotos y recomendaciones locales. Los datos de herramientas y medición pueden completarse con el equipo que lleva la web.
 
 Podés extender cada espacio todo lo que necesites. Si una condición es igual para todas las salidas, explicala una vez y referila en las fichas correspondientes. Indicá siempre las excepciones.
+
+No hace falta buscar sinónimos ni cambiar los nombres conocidos de lugares y excursiones. Queremos conservar tu manera de explicar y sumar detalles reales. Podés decir «esto lo viví», «me lo confirmó el operador» o «todavía tengo que verificarlo» para que sepamos de dónde sale cada dato. Antes de publicar, te vamos a devolver los textos para que confirmes que suenan a vos y describen bien el servicio.
 
 **Quién responde, rol y fecha de actualización**
 
@@ -72,6 +74,58 @@ Si tuvieras que elegir una sensación, una forma de atender y una experiencia qu
 
 Respuesta:
 
+## 1A. Cómo habla Cari en una conversación real
+
+Este bloque profundiza M07. Respondé espontáneamente, como a un pasajero; no hace falta preparar un discurso. Las situaciones son ejemplos para escuchar tu forma de asesorar, no pedidos de reservas reales.
+
+**VOZ01. Alguien te escribe: «Hola, llegamos mañana a Carlos Paz y no sabemos qué hacer». ¿Qué le contestás?**
+
+Escribí o grabá tu primer mensaje, las preguntas que harías y cómo seguirías cuando te cuente su plan. Queremos escuchar tu saludo, tu ritmo y tu manera de generar confianza.
+
+Respuesta:
+
+**VOZ02. ¿Cómo recomendás una salida sin sonar como un aviso?**
+
+Elegí una excursión que conozcas personalmente y mandanos el audio o texto que usarías para recomendarla. Contá qué se hace, para quién la elegirías y algo que advertirías antes de reservar. Si no la hiciste, elegí otra o aclaralo.
+
+Respuesta:
+
+**VOZ03. ¿Cómo respondés cuando alguien dice «me parece caro», «¿por qué reservar con vos?» o «¿me asegurás que va a salir todo bien?»?**
+
+Elegí dos situaciones y respondé como lo harías en una conversación. ¿Qué podés asegurar y qué depende del clima, del prestador u otras condiciones? Nos sirve tu forma de explicar límites sin perder cercanía.
+
+Respuesta:
+
+**VOZ04. ¿Qué palabras sentís tuyas y cuáles te suenan prestadas?**
+
+Compartí entre cinco y diez palabras o frases que uses de verdad, con un ejemplo de cuándo las decís. Después nombrá las que te incomodan. Por ejemplo, ¿dirías «curamos experiencias», «full day», «pickup», «una escapadita» o ninguna de esas? Podés rechazarlas todas; no buscamos imponerte una forma de hablar.
+
+Respuesta:
+
+**VOZ05. ¿Hablás como «yo» o como «nosotros», y cómo te dirigís a cada pasajero?**
+
+¿Usás vos, ustedes o usted? ¿Cambia con familias, jóvenes o responsables de grupos? Mostranos si usás humor, emojis o expresiones cordobesas y en qué momentos preferís hablar de forma más directa o seria. No hace falta exagerar lo local.
+
+Respuesta:
+
+**VOZ06. ¿Cómo dirías con tus palabras tres frases de la web actual?**
+
+Reescribí o explicá en un audio: «Experiencias con criterio», «Curamos salidas para que vuelvas con algo más que fotos lindas» y «Tu viaje, no el nuestro». ¿Cuáles te representan y cuáles sacarías? Podés proponer una explicación completamente distinta, con un ejemplo real del servicio.
+
+Respuesta:
+
+**VOZ07. Si al terminar de hablar alguien dice «¿cómo hacemos para reservar?», ¿cómo lo invitás a dar el siguiente paso?**
+
+Contanos tu respuesta habitual, qué datos pedís y cómo cerrás. También qué dirías a quien todavía está averiguando y no quiere decidir hoy. Buscamos frases para los botones y mensajes de la web que se parezcan a tu atención real.
+
+Respuesta:
+
+**VOZ08. ¿Podés compartir dos o tres ejemplos de mensajes escritos por vos que representen bien tu atención?**
+
+Podés volver a escribirlos de memoria: una recomendación, una aclaración o una respuesta después de la salida. No hace falta enviar conversaciones completas ni capturas; quitá nombres, teléfonos, reservas y cualquier dato del pasajero. Indicá qué expresiones querés conservar y si podemos adaptarlas para la web.
+
+Respuesta:
+
 ## 2. Datos del negocio, equipo y contacto
 
 **N01. ¿Cuál es el nombre público correcto del negocio y quiénes están detrás?**
@@ -88,7 +142,7 @@ Respuesta:
 
 **N03. ¿Cuál es el teléfono correcto y en qué horarios atienden de verdad?**
 
-La web usa WhatsApp +54 9 3541 65-5499. ¿También reciben llamadas? La ficha de Google figura con atención las 24 horas: ¿es correcto para todos los días? ¿Qué respuesta puede esperar alguien fuera del horario habitual?
+La web usa WhatsApp +54 9 3541 65-5499. ¿También reciben llamadas? En la revisión del 17 de diciembre de 2026, la ficha de Google informaba atención las 24 horas: ¿sigue así y refleja la atención real? ¿Qué respuesta puede esperar alguien fuera del horario habitual?
 
 Respuesta:
 
@@ -246,6 +300,7 @@ Estos puntos se responden para cada una de las 12 experiencias de las secciones 
 - **F10. Reserva y cambios:** confirmación, seña, cancelación, reprogramación, clima y decisiones del prestador.
 - **F11. Pruebas propias:** fotos, videos, historias, reseñas y fecha de última experiencia directa del equipo en esa salida.
 - **F12. Diferencia y dudas:** por qué elegirla con Cari, tres preguntas reales antes de reservar y una expectativa que convenga aclarar.
+- **F13. Tu mirada, si la conocés personalmente:** contá un momento concreto del recorrido con tus palabras, un detalle que no se vea en las fotos y un consejo que le darías a un amigo. Indicá cuándo fuiste. Si solo tenés información del prestador, aclaralo; no necesitamos inventar una vivencia. Podés referir a una respuesta de la ficha donde ya lo hayas contado.
 
 ## 7. City Tour Lacustre
 
@@ -825,6 +880,24 @@ Explicá cómo lo conociste y cuándo lo recomendarías. No hace falta revelar l
 
 Respuesta:
 
+**G07. Si alguien te pide «la mejor excursión», ¿entre qué opciones lo ayudás a decidir?**
+
+Elegí dos o tres comparaciones que hagas seguido y contá cómo cambia tu recomendación según presupuesto, tiempo de viaje, ganas de caminar y composición del grupo. ¿Qué haría que descartes tu primera opción? Si ya lo explicaste en una ficha, referí a esa respuesta.
+
+Respuesta:
+
+**G08. ¿Qué nombres confunden a quienes llegan y cómo los aclarás vos?**
+
+Pensá en paseos, lugares o servicios que la gente llama de distintas maneras. Contá qué suelen pedir y qué propuesta corresponde realmente. ¿Qué diferencia hay entre estar en Carlos Paz y salir desde Carlos Paz hacia otro valle? Usá ejemplos de consultas que hayas recibido.
+
+Respuesta:
+
+**G09. ¿Qué recomendación tuya cambió con la experiencia o dejó de estar vigente?**
+
+Contá qué cambió, cuándo lo verificaste y qué aconsejás ahora. Puede ser una combinación que no da con los tiempos, una parada, una temporada o un servicio. ¿Dónde confirmás esos datos antes de recomendarlos? Nos ayuda a evitar consejos repetidos que ya no sirven.
+
+Respuesta:
+
 ## 20. Qué debe quedar publicado y cómo mantenerlo
 
 **W01. Al revisar la home y el catálogo, ¿qué sentís que representan bien a Cari y qué no?**
@@ -859,7 +932,7 @@ Respuesta:
 
 **W06. ¿Quién puede gestionar Search Console, Analytics y la ficha de Google?**
 
-Solo indicá la persona responsable y si ya existen esas herramientas. No escribas contraseñas ni códigos. Luego coordinaremos los accesos por los canales correspondientes.
+Search Console ya está implementado, según confirmó el responsable de la web. Solo falta identificar quién lo gestiona y quién puede revisar sus informes; no tenés que configurarlo de nuevo. Para Analytics y la ficha de Google, indicá responsables y estado actual si lo conocés, o derivá la pregunta al equipo. No escribas contraseñas ni códigos; los accesos se coordinan por los canales correspondientes.
 
 Respuesta:
 
@@ -871,6 +944,8 @@ Respuesta:
 
 ## Antes de darlo por terminado
 
-Revisá que las 12 fichas tengan sus respuestas F01–F12, que los datos variables indiquen fecha y que las diferencias entre «incluido», «opcional» y «a confirmar» estén claras. Marcá qué material o historias pueden publicarse y qué información es solo para que entendamos el negocio.
+Revisá que las 12 fichas tengan sus respuestas F01–F12, que F13 aporte tu mirada cuando conozcas personalmente la salida, que los datos variables indiquen fecha y que las diferencias entre «incluido», «opcional» y «a confirmar» estén claras. Marcá qué material o historias pueden publicarse y qué información es solo para que entendamos el negocio.
+
+Al revisar los textos que preparemos, señalá cualquier frase que nunca dirías, dato sin confirmar o promesa que no puedas cumplir. Vamos a conservar los nombres claros de destinos y servicios, y adaptar el vocabulario, el ritmo y los ejemplos a tu forma real de atender. Tu revisión cierra ese trabajo.
 
 Con estas respuestas podremos escribir con la voz de Cari y completar cada página con información que ayude a elegir y reservar.

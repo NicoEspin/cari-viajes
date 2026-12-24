@@ -134,7 +134,7 @@ export function ExcursionDetailPage({ excursion }: { excursion: Excursion }) {
           <div className="grid gap-px overflow-hidden border border-[var(--border-default)] bg-[var(--border-default)] md:grid-cols-2">
             {excursion.highlights.map((highlight) => (
               <article key={highlight} className="bg-white p-5 md:p-6">
-                <p className="text-[0.62rem] tracking-[0.22em] uppercase text-[var(--brand-primary)]">Highlight</p>
+                <p className="text-[0.62rem] tracking-[0.22em] uppercase text-[var(--brand-primary)]">Para tener en cuenta</p>
                 <p className="mt-4 text-[0.96rem] leading-7 text-[var(--text-secondary)]">{highlight}</p>
               </article>
             ))}
@@ -148,7 +148,7 @@ export function ExcursionDetailPage({ excursion }: { excursion: Excursion }) {
             <div>
               <SectionEyebrow>Recorrido</SectionEyebrow>
               <h2 className="mt-4 font-display text-[2rem] leading-[1.02] text-[var(--text-primary)] md:text-[2.8rem]">
-                Itinerario, incluye y notas utiles.
+                Recorrido, qué incluye y recomendaciones.
               </h2>
             </div>
             <div className="grid gap-3 text-[0.68rem] tracking-[0.18em] uppercase text-[var(--text-muted)] sm:grid-cols-2 lg:grid-cols-4">
@@ -221,6 +221,7 @@ export function ExcursionDetailPage({ excursion }: { excursion: Excursion }) {
                 <p className="mt-3 text-sm leading-7 text-[var(--text-secondary)]">{item.teaser}</p>
                 <Link
                   href={`/excursiones/${item.slug}`}
+                  aria-label={`Ver recorrido de ${item.shortTitle}`}
                   className={`mt-6 ${excursionDetailCtaClassName}`}
                 >
                   Ver detalle
@@ -234,7 +235,7 @@ export function ExcursionDetailPage({ excursion }: { excursion: Excursion }) {
       <section className="px-5 pb-16 pt-2 md:px-10 md:pb-20">
         <div className="mx-auto grid max-w-[1200px] gap-8 border border-[var(--border-default)] bg-[var(--neutral-950)] px-6 py-8 text-white md:px-10 md:py-10 lg:grid-cols-[1fr_auto] lg:items-center">
           <div>
-            <SectionEyebrow>CTA Final</SectionEyebrow>
+            <SectionEyebrow>Consultá por esta salida</SectionEyebrow>
             <h2 className="mt-4 font-display text-[2.2rem] leading-[1.02] md:text-[3.2rem]">
               Si esta salida va, la reserva se termina en WhatsApp.
             </h2>

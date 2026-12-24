@@ -2,6 +2,8 @@
 
 Fecha: 17 de diciembre de 2026. Plazos de trabajo orientativos desde el despliegue; no son plazos garantizados de posicionamiento.
 
+Actualización posterior: el dominio correcto, robots y sitemap ya se verificaron en producción. El usuario confirmó que Search Console está implementado y solicitó indexación de las seis URL mostradas como «Descubierta: actualmente sin indexar». La falta de conexión con OpenSEO no implica ausencia de Search Console. Las mejoras de contenido y código realizadas mientras responde Cari están documentadas en `mejoras-sin-cuestionario.md`; todavía requieren despliegue.
+
 Informe y evidencias: proyecto Cari Turismo en OpenSEO, auditoría ba853a40-0ef5-4726-9dd8-357e52494fff.
 Proyecto: https://app.openseo.so/p/c46bb113-8143-4c29-b819-2af0968338c2
 
@@ -14,9 +16,10 @@ Informe final: https://app.openseo.so/p/c46bb113-8143-4c29-b819-2af0968338c2/rep
 - [x] Validar build y TypeScript de producción.
 - [x] Validar 14 URLs locales, sus canonical, sitemap de 14 URLs, robots, filtro con canonical base y 404 real.
 - [x] Ejecutar ESLint sobre app, components, content y lib sin warnings.
-- [ ] Desplegar esta corrección en el alojamiento del sitio. El sitio público conserva el dominio anterior en sus declaraciones al momento de la auditoría.
+- [x] Desplegar la corrección del dominio: se comprobó el host definitivo en canonical de home y catálogo, robots y sitemap públicos durante la revisión posterior.
 - [ ] Confirmar HTTPS y www finales en home y rutas profundas, con una redirección permanente por variante cuando sea posible. Las variantes raíz HTTP/www ya llegan al host preferido; falta documentar códigos y rutas profundas tras desplegar.
-- [ ] Conectar la propiedad de Cari en Search Console, enviar https://www.cariturismo.com.ar/sitemap.xml e inspeccionar home, catálogo y Bar de Hielo.
+- [x] Implementar Search Console. Confirmado por el usuario; también informó solicitudes de indexación para las seis URL de su captura.
+- [ ] Confirmar el estado del sitemap enviado en Search Console y revisar la inspección de las páginas importantes. No hay lectura directa de esos informes en esta sesión.
 - [ ] Comprobar canonical declarada y elegida por Google. Repetir inspección después del nuevo rastreo.
 
 Aceptación: 14 URLs del sitemap con respuesta 200, canonical al host definitivo, cero referencias al .com en HTML/JSON-LD/robots/sitemap, y propiedad correcta de GSC. No se necesita controlar el dominio .com para corregir las declaraciones propias.
@@ -26,9 +29,10 @@ Aceptación: 14 URLs del sitemap con respuesta 200, canonical al host definitivo
 ### Catálogo y home
 
 - [x] Mantener un único H1 semántico de la home en ambas vistas. Implementado como título accesible con el mismo texto del mensaje visual, cuyas copias responsive quedan fuera de la lectura asistida.
-- [x] Convertir el título principal del catálogo en H1: «Excursiones desde Carlos Paz, a tu ritmo».
+- [x] Mantener el título principal del catálogo como H1: «Excursiones en Carlos Paz y las sierras de Córdoba».
 - [x] Sustituir la meta description del catálogo: «Compará excursiones desde Carlos Paz, paseos por el lago y salidas a las sierras. Consultá recorridos, traslados y disponibilidad por WhatsApp.»
 - [ ] Agregar un resumen útil para elegir: duración, punto de salida, retiro por hotel, nivel de caminata y qué incluye cada opción.
+- [x] Preparar una comparación de las 12 experiencias con destino, duración o franja horaria y enlaces a las fichas, usando el contenido existente. Falta desplegar; los detalles operativos adicionales dependen del cuestionario.
 - [ ] Mantener filtros funcionales con canonical a /excursiones; no indexar combinaciones vacías como páginas de destino. Evaluar noindex solo cuando GSC muestre que hace falta; no bloquearlas en robots si Google necesita leer sus etiquetas.
 - [x] Revisar enlaces a fichas, regresar al catálogo y relacionados. Se mantienen los slugs y se agregan breadcrumbs visibles en catálogo y fichas.
 

@@ -65,8 +65,19 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <div className="mx-auto mt-10 w-full max-w-[1200px] border-t border-white/10 pt-6 text-xs text-[var(--text-on-dark-secondary)]">
+      <div className="mx-auto mt-10 flex w-full max-w-[1200px] flex-col gap-3 border-t border-white/10 pt-6 text-xs text-[var(--text-on-dark-secondary)] sm:flex-row sm:items-center sm:justify-between">
         <p>Villa Carlos Paz, Cordoba, Argentina · {new Date().getFullYear()}</p>
+        <p>
+          Diseño y desarrollo por{" "}
+          <a
+            href="https://www.synttek.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block rounded-sm py-2 font-medium underline underline-offset-4 transition-colors hover:text-[var(--brand-accent-1)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--brand-accent-1)]"
+          >
+            Synttek
+          </a>
+        </p>
       </div>
     </footer>
   );
