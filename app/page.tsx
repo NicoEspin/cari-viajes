@@ -6,7 +6,7 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { GallerySection } from "@/components/sections/GallerySection";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { InstagramSection } from "@/components/sections/InstagramSection";
-import { SocialProofSection } from "@/components/sections/SocialProofSection";
+import { GoogleReviewsSection } from "@/components/sections/GoogleReviewsSection";
 import { ValuePropSection } from "@/components/sections/ValuePropSection";
 import { WhatsAppCtaSection } from "@/components/sections/WhatsAppCtaSection";
 import { WhatsAppFab } from "@/components/ui/WhatsAppFab";
@@ -36,7 +36,7 @@ export default function Home() {
         <ValuePropSection />
         <ExperiencesSection />
         <GallerySection />
-        <SocialProofSection />
+        <GoogleReviewsSection />
         <WhatsAppCtaSection />
         <InstagramSection />
         <FaqSection />

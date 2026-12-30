@@ -1,5 +1,47 @@
 @import "tailwindcss";
 
+.reviews-carousel { width: 100%; }
+.reviews-viewport {
+  width: 100%;
+  overflow-x: auto;
+  padding-block: 4px 12px;
+  --reviews-fade: clamp(24px, 6vw, 120px);
+  mask-image: linear-gradient(to right, transparent, black var(--reviews-fade), black calc(100% - var(--reviews-fade)), transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black var(--reviews-fade), black calc(100% - var(--reviews-fade)), transparent);
+  scrollbar-width: thin;
+  outline-offset: -3px;
+}
+.reviews-track { display: flex; width: max-content; }
+.reviews-group { display: flex; align-items: stretch; gap: 16px; padding-right: 16px; }
+.reviews-duplicate { display: none; }
+.reviews-carousel[data-animated] .reviews-viewport { overflow: hidden; touch-action: pan-y; }
+.reviews-carousel[data-animated] .reviews-track { will-change: transform; }
+.reviews-carousel[data-animated] .reviews-duplicate { display: flex; }
+.review-card {
+  display: flex;
+  flex-direction: column;
+  width: min(82vw, 350px);
+  flex-shrink: 0;
+  padding: 24px;
+  border: 1px solid #d9dfd6;
+  border-radius: 18px;
+  background: #fffdf8;
+  color: #233f35;
+}
+.review-card-dark { background: #064b3e; color: #fffdf8; border-color: #064b3e; }
+.review-stars { color: #946200; }
+.review-card-dark .review-stars { color: #fccb3e; }
+.review-avatar { background: #e8ede2; color: #064b3e; }
+.review-card-dark .review-avatar { background: #ecf93e; }
+@media (min-width: 768px) {
+  .review-card { width: 390px; padding: 26px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reviews-carousel .reviews-viewport { overflow-x: auto; touch-action: auto; }
+  .reviews-carousel .reviews-track { transform: none !important; will-change: auto; }
+  .reviews-carousel .reviews-duplicate { display: none !important; }
+}
+
 @font-face {
   font-family: "Cooper BT";
   src: local("Cooper BT");
